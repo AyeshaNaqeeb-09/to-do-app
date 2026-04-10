@@ -1,0 +1,8 @@
+# Requirements for Todo App (alternative to UV)
+# Install using: pip install -r requirements.txt
+
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pg8000>=1.31.0
+pydantic==2.5.0
+python-dotenv==1.0.0
